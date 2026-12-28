@@ -64,3 +64,30 @@ Clone or download this repo, open any project folder and open its HTML file in y
 | [Leaderboard](./52-leaderboard) |
 | [Blog Card](./53-blog-card) |
 | [Personal Portfolio Website](./Personal%20Portfolio%20Website) |
+
+
+---
+
+<div align="center">
+  <img src="profile.jpg" width="110" alt="Ashif Rza">
+  <h3>ASHIF RZA</h3>
+  <p>Full Stack Developer</p>
+  <img src="https://img.shields.io/badge/Available_for_work-A6F75A?style=for-the-badge" alt="Available for work">
+  <br><br>
+  <a href="https://www.ashifrza.in/"><img src="https://img.shields.io/badge/Visit_Portfolio-303030?style=for-the-badge" alt="Visit Portfolio"></a>
+  <a href="mailto:ashiffrza@gmail.com"><img src="https://img.shields.io/badge/Send_Message-FF5B04?style=for-the-badge" alt="Send Message"></a>
+  <p>&#9889; Currently building cool things</p>
+</div>
+
+---
+
+<div align="center">
+  <img src="profile.jpg" width="110" alt="Ashif Rza">
+  <h3>ASHIF RZA</h3>
+  <p>Full Stack Developer</p>
+  <img src="https://img.shields.io/badge/Available_for_work-A6F75A?style=for-the-badge" alt="Available for work">
+  <br><br>
+  <a href="https://www.ashifrza.in/"><img src="https://img.shields.io/badge/Visit_Portfolio-303030?style=for-the-badge" alt="Visit Portfolio"></a>
+  <a href="mailto:ashiffrza@gmail.com"><img src="https://img.shields.io/badge/Send_Message-FF5B04?style=for-the-badge" alt="Send Message"></a>
+  <p>&#9889; Currently building cool things</p>
+</div>
